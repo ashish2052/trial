@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="login-card" class="card">
+            <h1>Welcome Back</h1>
+            <p>Please enter your code to continue.</p>
+
+            <div class="input-group">
+                <input type="password" id="passcode" placeholder="Enter code" maxlength="4">
+                <div id="error-msg" class="error hidden">Invalid code</div>
+            </div>
+
+            <button id="login-btn">Login</button>
+        </div>
+
+        <div id="success-card" class="card hidden">
+            <h1>Login successful</h1>
+            <p>Welcome to the dashboard!</p>
+            <button id="logout-btn" class="secondary">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
